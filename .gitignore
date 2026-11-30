@@ -1,0 +1,11 @@
+.env
+api/.env
+api/portfolio_database.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+ui/dist/
+ui/node_modules/
+
+.venv
